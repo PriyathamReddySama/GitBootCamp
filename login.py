@@ -1,1 +1,2 @@
-print("Hi Bro")
+user = input("Enter Username:")
+print(user)
